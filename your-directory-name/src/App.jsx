@@ -660,11 +660,14 @@ export default function App() {
         <div style={{
           flex: 5,
           padding: 32,
+          paddingBottom: 80,
           borderRight: '1px solid #f1f3f7',
           display: 'flex',
           flexDirection: 'column',
           background: '#fcfdff',
           minWidth: 0,
+          position: 'relative',
+          zIndex: 1,
         }}>
           {/* Difficulty and Question Selection */}
           <div style={{ marginBottom: 16, display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'flex-start', flexWrap: 'wrap' }}>
@@ -738,6 +741,7 @@ export default function App() {
             style={{
               width: '100%',
               minHeight: '24vh',
+              maxHeight: '50vh',
               fontFamily: 'JetBrains Mono, Fira Mono, monospace',
               fontSize: 18,
               borderRadius: 8,
@@ -764,6 +768,8 @@ export default function App() {
               boxShadow: 'none',
               cursor: 'pointer',
               transition: 'background 0.2s',
+              position: 'relative',
+              zIndex: 10,
             }}
             onMouseOver={e => e.currentTarget.style.background = '#1d4ed8'}
             onMouseOut={e => e.currentTarget.style.background = '#2563eb'}
@@ -853,9 +859,12 @@ export default function App() {
         <div style={{
           flex: 5,
           padding: 32,
+          paddingBottom: 80,
           background: '#fcfdff',
           overflowY: 'auto',
           minWidth: 0,
+          position: 'relative',
+          zIndex: 1,
         }}>
           <h2 style={{ fontWeight: 700, color: '#1a2a3a', marginBottom: 14, fontSize: 22, letterSpacing: -0.5 }}>Data Tables</h2>
           {renderTable(
@@ -886,7 +895,7 @@ export default function App() {
         borderRadius: 8,
         boxShadow: '0 2px 8px 0 rgba(60, 100, 180, 0.06)',
         padding: '10px 22px',
-        zIndex: 100,
+        zIndex: 50,
         border: '1px solid #e5e7eb',
         letterSpacing: 0.1,
         pointerEvents: 'auto',
